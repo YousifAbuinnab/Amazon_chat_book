@@ -50,3 +50,6 @@ poetry.lock
 .DS_Store
 Thumbs.db
 
+# Large data files (too large for GitHub)
+archive/*.csv
+
