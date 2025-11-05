@@ -100,7 +100,11 @@ The application expects two CSV files in the `archive/` directory:
   - Ratings, review text, timestamps
   - User information, verified purchases
 
-**Note**: These CSV files are large (>100MB) and are not included in this repository due to GitHub's file size limits. You'll need to obtain these files separately and place them in the `archive/` directory to run the application.
+**Note**: The CSV files are large (>100MB) and are stored as `archive.zip` in this repository using Git LFS (Large File Storage). To use the application:
+
+1. Clone the repository
+2. Extract `archive.zip` to create the `archive/` directory with the CSV files
+3. The application will automatically find the files in the `archive/` directory
 
 ## Configuration
 
