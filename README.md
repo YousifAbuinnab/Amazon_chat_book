@@ -100,6 +100,8 @@ The application expects two CSV files in the `archive/` directory:
   - Ratings, review text, timestamps
   - User information, verified purchases
 
+**Note**: These CSV files are large (>100MB) and are not included in this repository due to GitHub's file size limits. You'll need to obtain these files separately and place them in the `archive/` directory to run the application.
+
 ## Configuration
 
 ### System Prompt
